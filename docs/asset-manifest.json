@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/incipere-ngo/static/css/main.94778e9e.css",
+    "main.js": "/incipere-ngo/static/js/main.b3ba197f.js",
+    "static/js/453.c347c12a.chunk.js": "/incipere-ngo/static/js/453.c347c12a.chunk.js",
+    "index.html": "/incipere-ngo/index.html",
+    "main.94778e9e.css.map": "/incipere-ngo/static/css/main.94778e9e.css.map",
+    "main.b3ba197f.js.map": "/incipere-ngo/static/js/main.b3ba197f.js.map",
+    "453.c347c12a.chunk.js.map": "/incipere-ngo/static/js/453.c347c12a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.94778e9e.css",
+    "static/js/main.b3ba197f.js"
+  ]
+}
